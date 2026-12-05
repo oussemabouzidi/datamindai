@@ -1,0 +1,39 @@
+# Python bytecode and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+
+# Streamlit local state
+.streamlit/credentials.toml
+
+# Temporary files, editor files and OS metadata
+*.tmp
+*.temp
+*.log
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data outputs; keep the directory marker
+data/*
+!data/.gitkeep
